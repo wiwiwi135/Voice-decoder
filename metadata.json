@@ -1,0 +1,7 @@
+{
+  "name": "Acoustic Steganography Watermark",
+  "description": "A proof-of-concept application for embedding and extracting invisible acoustic watermarks (student IDs) using high-frequency audio signals (FSK).",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
